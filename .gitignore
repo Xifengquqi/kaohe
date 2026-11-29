@@ -37,3 +37,5 @@ venv/
 *.mp4
 *.avi
 *.mov
+# 例外: 提交用的演示视频(1.8MB), 明确要进仓库
+!docs/video/demo.mp4
